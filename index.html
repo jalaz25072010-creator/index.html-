@@ -1,0 +1,274 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Bidan Rika Yulia • Pendamping Kelahiran Penuh Cinta</title>
+    <script src="https://cdn.tailwindcss.com"></script>
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.6.0/css/all.min.css">
+    <style>
+        @import url('https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600&family=Playfair+Display:wght@700&display=swap');
+        
+        body {
+            font-family: 'Inter', system_ui, sans-serif;
+        }
+        .heading {
+            font-family: 'Playfair Display', sans-serif;
+        }
+
+        .hero-bg {
+            background: linear-gradient(rgba(255, 139, 177, 0.88), rgba(255, 107, 157, 0.85)),
+                        url('https://picsum.photos/id/1015/2000/1200') center/cover no-repeat;
+        }
+
+        .pink-gradient {
+            background: linear-gradient(135deg, #ff8fb1, #ff6b9d);
+        }
+
+        .card-hover {
+            transition: all 0.4s cubic-bezier(0.4, 0, 0.2, 1);
+        }
+        .card-hover:hover {
+            transform: translateY(-12px);
+            box-shadow: 0 25px 50px -12px rgba(255, 139, 177, 0.25);
+        }
+
+        .nav-link {
+            position: relative;
+        }
+        .nav-link:after {
+            content: '';
+            position: absolute;
+            width: 0;
+            height: 2px;
+            bottom: -4px;
+            left: 0;
+            background-color: #ff8fb1;
+            transition: width 0.3s ease;
+        }
+        .nav-link:hover:after {
+            width: 100%;
+        }
+    </style>
+</head>
+<body class="bg-white text-gray-800">
+
+    <!-- NAVBAR -->
+    <nav class="bg-white border-b sticky top-0 z-50 shadow-sm">
+        <div class="max-w-7xl mx-auto px-6 py-5 flex justify-between items-center">
+            <div class="flex items-center gap-3">
+                <div class="w-12 h-12 pink-gradient rounded-3xl flex items-center justify-center text-4xl text-white shadow-inner">
+                    👶
+                </div>
+                <div>
+                    <h1 class="heading text-4xl font-bold text-pink-500">Bidan Rika Yulia</h1>
+                    <p class="text-xs text-pink-400 -mt-1">Pendamping Kelahiran</p>
+                </div>
+            </div>
+
+            <div class="hidden md:flex items-center gap-8 text-sm font-medium">
+                <a href="#beranda" onclick="smoothScroll('beranda')" class="nav-link">Beranda</a>
+                <a href="#layanan" onclick="smoothScroll('layanan')" class="nav-link">Layanan</a>
+                <a href="#testimoni" onclick="smoothScroll('testimoni')" class="nav-link">Testimoni</a>
+                <a href="#kontak" onclick="smoothScroll('kontak')" class="nav-link">Kontak</a>
+            </div>
+
+            <a href="https://wa.me/6287774662004" target="_blank"
+               class="pink-gradient text-white px-8 py-3.5 rounded-3xl font-semibold flex items-center gap-2 hover:shadow-lg">
+                <i class="fa-brands fa-whatsapp text-lg"></i>
+                <span>Hubungi via WhatsApp</span>
+            </a>
+        </div>
+    </nav>
+
+    <!-- HERO SECTION -->
+    <section id="beranda" class="hero-bg min-h-screen flex items-center text-white">
+        <div class="max-w-7xl mx-auto px-6">
+            <div class="max-w-xl">
+                <div class="inline-flex items-center gap-2 bg-white/20 backdrop-blur px-5 py-2 rounded-3xl mb-6">
+                    <div class="w-2.5 h-2.5 bg-white rounded-full animate-pulse"></div>
+                    <span class="text-sm font-medium">Buka 24 Jam • Siap Mendampingi</span>
+                </div>
+
+                <h1 class="heading text-6xl md:text-7xl leading-none font-bold mb-6">
+                    Melahirkan dengan<br><span class="text-white">Cinta dan Kehangatan</span>
+                </h1>
+
+                <p class="text-xl text-white/90 mb-10">
+                    Bidan Rika Yulia siap mendampingi Anda dari masa kehamilan, persalinan normal, hingga masa nifas dengan penuh kasih sayang dan profesionalisme.
+                </p>
+
+                <div class="flex flex-wrap gap-4">
+                    <a href="#kontak" onclick="smoothScroll('kontak')"
+                       class="pink-gradient px-10 py-5 rounded-3xl font-semibold text-lg shadow-lg hover:scale-105">
+                        Hubungi Saya
+                    </a>
+                    <a href="#layanan" onclick="smoothScroll('layanan')"
+                       class="border-2 border-white px-10 py-5 rounded-3xl font-semibold text-lg hover:bg-white/10">
+                        Lihat Layanan
+                    </a>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- LAYANAN -->
+    <section id="layanan" class="py-24 bg-[#fff9fb]">
+        <div class="max-w-7xl mx-auto px-6">
+            <div class="text-center mb-14">
+                <h2 class="heading text-5xl font-semibold text-gray-800">Layanan yang Saya Berikan</h2>
+                <p class="text-gray-600 mt-3 max-w-md mx-auto">
+                    Pelayanan kebidanan lengkap dengan pendekatan personal dan penuh perhatian
+                </p>
+            </div>
+
+            <div class="grid md:grid-cols-2 lg:grid-cols-4 gap-8">
+                <div class="bg-white p-8 rounded-3xl card-hover">
+                    <div class="text-6xl mb-6">🩺</div>
+                    <h3 class="text-2xl font-semibold mb-3">Pemeriksaan Kehamilan</h3>
+                    <p class="text-gray-600">Pemeriksaan rutin, USG, dan pemantauan perkembangan janin secara teliti.</p>
+                    <p class="text-pink-500 font-medium mt-8">Mulai Rp 250.000</p>
+                </div>
+
+                <div class="bg-white p-8 rounded-3xl card-hover">
+                    <div class="text-6xl mb-6">👶</div>
+                    <h3 class="text-2xl font-semibold mb-3">Persalinan Normal</h3>
+                    <p class="text-gray-600">Pendampingan persalinan normal di klinik maupun home birth.</p>
+                    <p class="text-pink-500 font-medium mt-8">Mulai Rp 4.800.000</p>
+                </div>
+
+                <div class="bg-white p-8 rounded-3xl card-hover">
+                    <div class="text-6xl mb-6">🌸</div>
+                    <h3 class="text-2xl font-semibold mb-3">Perawatan Nifas</h3>
+                    <p class="text-gray-600">Kunjungan rumah, perawatan luka, dan pemulihan pasca melahirkan.</p>
+                    <p class="text-pink-500 font-medium mt-8">Paket Rp 1.350.000</p>
+                </div>
+
+                <div class="bg-white p-8 rounded-3xl card-hover">
+                    <div class="text-6xl mb-6">💕</div>
+                    <h3 class="text-2xl font-semibold mb-3">Konsultasi ASI &amp; KB</h3>
+                    <p class="text-gray-600">Dukungan menyusui eksklusif dan konsultasi keluarga berencana.</p>
+                    <p class="text-pink-500 font-medium mt-8">Mulai Rp 150.000</p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- TESTIMONI -->
+    <section id="testimoni" class="py-24 bg-white">
+        <div class="max-w-7xl mx-auto px-6">
+            <div class="text-center mb-14">
+                <h2 class="heading text-5xl font-semibold text-gray-800">Cerita dari Ibu-Ibu</h2>
+            </div>
+
+            <div class="grid md:grid-cols-3 gap-8">
+                <div class="bg-[#fff9fb] p-8 rounded-3xl card-hover">
+                    <div class="text-pink-400 text-2xl mb-4">★★★★★</div>
+                    <p class="italic text-gray-700">"Bidan Rika sangat sabar dan penuh kasih. Persalinan saya berjalan lancar dan nyaman sekali."</p>
+                    <div class="mt-8 flex items-center gap-4">
+                        <div class="w-10 h-10 bg-gray-200 rounded-2xl"></div>
+                        <div>
+                            <p class="font-medium">Nadia Putri</p>
+                            <p class="text-xs text-gray-500">Pandeglang</p>
+                        </div>
+                    </div>
+                </div>
+
+                <div class="bg-[#fff9fb] p-8 rounded-3xl card-hover">
+                    <div class="text-pink-400 text-2xl mb-4">★★★★★</div>
+                    <p class="italic text-gray-700">"Home birth dengan Bidan Rika membuat saya merasa tenang dan aman di rumah sendiri."</p>
+                    <div class="mt-8 flex items-center gap-4">
+                        <div class="w-10 h-10 bg-gray-200 rounded-2xl"></div>
+                        <div>
+                            <p class="font-medium">Rina Melati</p>
+                            <p class="text-xs text-gray-500">Serang</p>
+                        </div>
+                    </div>
+                </div>
+
+                <div class="bg-[#fff9fb] p-8 rounded-3xl card-hover">
+                    <div class="text-pink-400 text-2xl mb-4">★★★★★</div>
+                    <p class="italic text-gray-700">"Konsultasi ASI dari Bidan Rika sangat membantu. ASI saya lancar dan bayi saya sehat."</p>
+                    <div class="mt-8 flex items-center gap-4">
+                        <div class="w-10 h-10 bg-gray-200 rounded-2xl"></div>
+                        <div>
+                            <p class="font-medium">Citra Wulandari</p>
+                            <p class="text-xs text-gray-500">Tangerang</p>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- KONTAK -->
+    <section id="kontak" class="py-24 bg-gradient-to-br from-pink-500 to-pink-600 text-white">
+        <div class="max-w-7xl mx-auto px-6">
+            <div class="grid md:grid-cols-2 gap-16 items-center">
+                <div>
+                    <h2 class="heading text-5xl font-semibold mb-6">Hubungi Saya</h2>
+                    <p class="text-xl opacity-90 mb-10">
+                        Siap mendampingi perjalanan kehamilan dan kelahiran Anda dengan penuh kasih sayang.
+                    </p>
+                    <div class="space-y-8">
+                        <div class="flex items-start gap-5">
+                            <i class="fa-solid fa-phone text-4xl mt-1"></i>
+                            <div>
+                                <p class="text-2xl font-semibold">+62 877-7466-2004</p>
+                                <p class="opacity-75">WhatsApp &amp; Telepon 24 Jam</p>
+                            </div>
+                        </div>
+                        <div class="flex items-start gap-5">
+                            <i class="fa-solid fa-location-dot text-4xl mt-1"></i>
+                            <div>
+                                <p class="text-xl">Jl. Kedaton Grande Raya, Kp. Pamarian, RT.02/RW.03, Cilaku, Kota Serang, Banten</p>
+                                <p class="opacity-75">Buka setiap hari 08.00 – 21.00 WIB</p>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+
+                <form onsubmit="handleSubmit(event)" class="bg-white text-gray-800 rounded-3xl p-10 shadow-2xl">
+                    <h3 class="text-2xl font-semibold mb-6 text-pink-500">Kirim Pesan</h3>
+                    <div class="space-y-6">
+                        <input type="text" id="nama" placeholder="Nama Lengkap" required
+                               class="w-full px-6 py-4 rounded-2xl border border-gray-200 focus:border-pink-400 focus:outline-none">
+                        <input type="tel" id="wa" placeholder="Nomor WhatsApp" required
+                               class="w-full px-6 py-4 rounded-2xl border border-gray-200 focus:border-pink-400 focus:outline-none">
+                        <textarea id="pesan" rows="5" placeholder="Pesan atau pertanyaan Anda..." required
+                                  class="w-full px-6 py-4 rounded-3xl border border-gray-200 focus:border-pink-400 focus:outline-none resize-y"></textarea>
+                        <button type="submit"
+                                class="w-full pink-gradient py-6 rounded-3xl font-semibold text-white text-lg">
+                            Kirim Pesan
+                        </button>
+                    </div>
+                </form>
+            </div>
+        </div>
+    </section>
+
+    <!-- FOOTER -->
+    <footer class="bg-gray-900 text-gray-400 py-16">
+        <div class="max-w-7xl mx-auto px-6 text-center">
+            <div class="flex items-center justify-center gap-3 mb-6">
+                <div class="w-10 h-10 pink-gradient rounded-3xl flex items-center justify-center text-3xl text-white">👶</div>
+                <h1 class="heading text-3xl font-bold text-white">Bidan Rika Yulia</h1>
+            </div>
+            <p class="text-sm">© 2026 Bidan Rika Yulia • Pelayanan Kebidanan Profesional dengan Cinta</p>
+        </div>
+    </footer>
+
+    <script>
+        function smoothScroll(sectionId) {
+            document.getElementById(sectionId).scrollIntoView({ behavior: "smooth" });
+        }
+
+        function handleSubmit(e) {
+            e.preventDefault();
+            const nama = document.getElementById("nama").value || "Ibu";
+            alert(`Terima kasih, ${nama}!\n\nPesan Anda telah diterima oleh Bidan Rika Yulia.\nSaya akan segera menghubungi Anda via WhatsApp. ❤️`);
+            e.target.reset();
+        }
+    </script>
+</body>
+</html>
